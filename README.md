@@ -42,8 +42,6 @@ A full‑stack **MERN** application that lets you monitor real‑time stock quot
 
 ```bash
 # 1. Clone the repo
-git clone https://github.com/ChadubulaVani/EazyByts-Module-2.git
-cd EazyByts-Module-2
 
 # 2. Install dependencies
 # (uses workspaces – install once at the root)
@@ -56,8 +54,6 @@ cp .env.example .env
 # 4. Start both servers (concurrently)
 npm run dev
 ```
-
-> Visit **http://localhost:5173** to view the app. The API runs on **http://localhost:5000** by default.
 
 ---
 
@@ -112,9 +108,6 @@ Name | Purpose
 
 ---
 
-## 📜 License
-
-Distributed under the **MIT License** – see [`LICENSE`](LICENSE) for details.
 
 ---
 
